@@ -1,0 +1,36 @@
+# Qt Creator
+.qtcreator/
+*.user
+*.user.*
+CMakeLists.txt.user
+CMakeLists.txt.user.*
+
+# Папки сборки
+build/
+build-*/
+cmake-build-*/
+
+# Скомпилированные файлы
+*.o
+*.a
+*.so
+*.dylib
+*.exe
+*.dll
+
+# macOS
+.DS_Store
+*.app
+*.dSYM/
+
+# Qt сгенерированные файлы
+moc_*.cpp
+moc_*.h
+*.moc
+ui_*.h
+qrc_*.cpp
+
+# Временные файлы
+*.swp
+*.swo
+*~
